@@ -128,8 +128,6 @@ A full-stack booking platform built with Spring Boot and JavaScript, connecting 
 
 A personal website showcasing my work, skills, and developer journey.
 
-[![An image of @sasmithaliyanage's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/sasmithaliyanage)](https://holopin.io/@sasmithaliyanage)
-
 
 [Visit portfolio ↗](https://sasmithaliyanage.github.io)
 
@@ -153,6 +151,9 @@ A personal website showcasing my work, skills, and developer journey.
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SasmithaLiyanage&layout=compact&hide_border=true&bg_color=0B0F0C&title_color=F5FFF8&text_color=B5C7BC" alt="Most used programming languages"/>
 
 </div>
+
+[![An image of @sasmithaliyanage's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/sasmithaliyanage)](https://holopin.io/@sasmithaliyanage)
+
 
 <div align="center">
 
