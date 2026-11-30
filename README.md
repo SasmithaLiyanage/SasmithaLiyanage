@@ -128,6 +128,9 @@ A full-stack booking platform built with Spring Boot and JavaScript, connecting 
 
 A personal website showcasing my work, skills, and developer journey.
 
+[![An image of @sasmithaliyanage's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/sasmithaliyanage)](https://holopin.io/@sasmithaliyanage)
+
+
 [Visit portfolio ↗](https://sasmithaliyanage.github.io)
 
 </td>
